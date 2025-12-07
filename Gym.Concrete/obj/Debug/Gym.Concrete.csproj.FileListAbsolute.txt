@@ -1,0 +1,11 @@
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\bin\Debug\Gym.Concrete.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\bin\Debug\Gym.Concrete.pdb
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\bin\Debug\Gym.Interface.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\bin\Debug\Gym.Model.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\bin\Debug\Gym.Interface.pdb
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\bin\Debug\Gym.Model.pdb
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\obj\Debug\Gym.Concrete.csproj.AssemblyReference.cache
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\obj\Debug\Gym.Concrete.csproj.CoreCompileInputs.cache
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\obj\Debug\Gym.Concrete.csproj.CopyComplete
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\obj\Debug\Gym.Concrete.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Concrete\obj\Debug\Gym.Concrete.pdb

@@ -1,0 +1,9 @@
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\bin\Debug\Gym.Interface.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\bin\Debug\Gym.Interface.pdb
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\bin\Debug\Gym.Model.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\bin\Debug\Gym.Model.pdb
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\obj\Debug\Gym.Interface.csproj.AssemblyReference.cache
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\obj\Debug\Gym.Interface.csproj.CoreCompileInputs.cache
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\obj\Debug\Gym.Interface.csproj.CopyComplete
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\obj\Debug\Gym.Interface.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Interface\obj\Debug\Gym.Interface.pdb

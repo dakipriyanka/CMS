@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="PONIGYM Template">
+    <meta name="keywords" content="PONIGYM, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>PONIGYM | Template</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+
+    <link href="~/Assets/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link href="~/Assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="~/Assets/css/themify-icons.css" rel="stylesheet" />
+    <link href="~/Assets/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="~/Assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="~/Assets/css/slicknav.min.css" rel="stylesheet" />
+    <link href="~/Assets/css/style.css" rel="stylesheet" />
+  
+
+</head>
+<body>
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header Section Begin -->
+    <div class="header-section">
+        <div class="container">
+            <div class="logo">
+                
+                <a href="./index.html">
+             
+                    <img src="/Assets/img/logo.png" />
+                </a>
+            </div>
+            <div class="nav-menu">
+                <nav class="mainmenu mobile-menu">
+                    <ul>
+                        <li> @Html.ActionLink("Home", "Index", "Gymnavbar")</li>
+                        @*  <li> @Html.ActionLink("Home", "Index", "Gymnavbar")</li>*@
+                        <li> @Html.ActionLink("About", "AboutUs", "Gymnavbar")</li>
+                        @*<li><a href="./about-us.html">About</a></li>*@
+                        <li> @Html.ActionLink("Schedule", "Schedule", "Gymnavbar")</li>
+                        <li> @Html.ActionLink("Portfolio", "Gallery", "Gymnavbar")</li>
+                        <li>
+                            @Html.ActionLink("Blog", "Blog", "Gymnavbar")
+                            <ul class="dropdown">
+                                <li><a href="blog-details.html">Blog Details</a></li>
+                            </ul>
+                        </li>
+                        @*<li><a href="./contact.html">Contacts</a></li>*@
+                        <li> @Html.ActionLink("Contacts", "Contact", "Gymnavbar")</li>
+                    </ul>
+                </nav>
+                <div class="nav-right search-switch">
+                    <i class="ti-search"></i>
+                </div>
+            </div>
+            <div id="mobile-menu-wrap"></div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+    <div class="body-content">
+        @RenderBody()
+
+    </div>
+    <!-- Footer Section Begin -->
+    <footer class="footer-section">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="map-location">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d33245.297803635964!2d-73.76987401620775!3d40.704774398815005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1575866843291!5m2!1sen!2sbd" style="border:0;" allowfullscreen=""></iframe>
+                        <div class="map-widget">
+                            <i class="fa fa-map-marker"></i>
+                            <div class="map-address">
+
+                                <img src="~/Assets/img/map-location.jpg" />
+                                <ul class="map-text">
+                                    <li><span>Address:</span> Iris Watson, Box 283, NY</li>
+                                    <li><span>Phone:</span> 12-456-791</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="footer-form set-bg" data-setbg="/Assets/img/contact-form-bg.jpg">
+                     
+                        <div class="row">
+                            <div class="col-lg-10">
+                                <div class="section-title">
+                                    <h2>Request A Call Back</h2>
+                                    <p>
+                                        Shape your body and burn fat with strength training. With the right equipment
+                                        such as free weights or resistance machines.
+                                    </p>
+                                </div>
+                                <form action="#">
+                                    <div class="row">
+                                        <div class="col-lg-6">
+                                            <input type="text" placeholder="Name">
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <input type="text" placeholder="Email">
+                                        </div>
+                                        <div class="col-lg-12">
+                                            <input type="text" placeholder="Subject">
+                                            <textarea placeholder="Message"></textarea>
+                                            <button type="submit">Submit <i class="ti-angle-double-right"></i></button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="register">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="copyright">
+                            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                            Copyright &copy;
+                            <script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+                            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                        </div>
+                        <div class="footer-widget">
+                            <ul>
+                                <li>Privacy Policy</li>
+                                <li>Terms Of Service</li>
+                                <li>Careers</li>
+                            </ul>
+                        </div>
+                        <div class="footer-links">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+
+    <script src="~/Assets/js/jquery-3.3.1.min.js"></script>
+    <script src="~/Assets/js/bootstrap.min.js"></script>
+    <script src="~/Assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/Assets/js/mixitup.min.js"></script>
+    <script src="~/Assets/js/jquery.slicknav.js"></script>
+    <script src="~/Assets/js/owl.carousel.min.js"></script>
+    <script src="~/Assets/js/main.js"></script>
+</body>
+</html>

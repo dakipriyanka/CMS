@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\priyanka\\CMS.gym\\CMS.gym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|c:\\priyanka\\cms.gym\\cms.gym\\cms.gym\\views\\blog\\blogindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\blog\\blogindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\views\\blog\\bloginsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\blog\\bloginsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\assets\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\assets\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\views\\gymnavbar\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\gymnavbar\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\views\\gymnavbar\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\gymnavbar\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\views\\admin\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\admin\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\views\\gymnavbar\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\gymnavbar\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|C:\\priyanka\\CMS.gym\\CMS.gym\\cms.gym\\views\\gymnavbar\\gallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C3186AD-96CF-4024-9841-7B3BB7556063}|CMS.gym\\CMS.gym.csproj|solutionrelative:cms.gym\\views\\gymnavbar\\gallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlogInsert.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Blog\\BlogInsert.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Blog\\BlogInsert.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Blog\\BlogInsert.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Blog\\BlogInsert.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T20:28:15.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "CMS.gym\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "CMS.gym\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T20:21:48.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlogIndex.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Blog\\BlogIndex.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Blog\\BlogIndex.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Blog\\BlogIndex.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Blog\\BlogIndex.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAUwJwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T20:19:52.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Assets\\css\\style.css",
+              "RelativeDocumentMoniker": "CMS.gym\\Assets\\css\\style.css",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Assets\\css\\style.css",
+              "RelativeToolTip": "CMS.gym\\Assets\\css\\style.css",
+              "ViewState": "AgIAAFcEAAAAAAAAAAAEwH8EAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-09-20T17:38:17.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Schedule.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\Schedule.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Gymnavbar\\Schedule.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\Schedule.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Gymnavbar\\Schedule.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T17:38:15.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Gallery.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\Gallery.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Gymnavbar\\Gallery.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\Gallery.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Gymnavbar\\Gallery.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T17:38:11.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Blog.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\Blog.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Gymnavbar\\Blog.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\Blog.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Gymnavbar\\Blog.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T17:38:05.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Admin\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Admin\\AdminIndex.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Admin\\AdminIndex.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Admin\\AdminIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T17:31:13.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "CMS.gym\\Views\\Gymnavbar\\AboutUs.cshtml",
+              "ToolTip": "C:\\priyanka\\CMS.gym\\CMS.gym\\CMS.gym\\Views\\Gymnavbar\\AboutUs.cshtml",
+              "RelativeToolTip": "CMS.gym\\Views\\Gymnavbar\\AboutUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-20T17:28:43.653Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

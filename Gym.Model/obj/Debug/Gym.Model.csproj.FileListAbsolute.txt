@@ -1,0 +1,6 @@
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Model\bin\Debug\Gym.Model.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Model\bin\Debug\Gym.Model.pdb
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Model\obj\Debug\Gym.Model.csproj.AssemblyReference.cache
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Model\obj\Debug\Gym.Model.csproj.CoreCompileInputs.cache
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Model\obj\Debug\Gym.Model.dll
+D:\Priyanka Daki\New folder\CMS.gym\Gym.Model\obj\Debug\Gym.Model.pdb
